@@ -4,7 +4,7 @@
 
 # PlaySpectrum OS (PSOS)
 
-**An Arch Linux gaming distribution for the living room.** Lumen brings PC games and console collections together on one home screen. Switch profiles, browse your library, and open the Control Center for sound, network, and session controls.
+**PlaySpectrum OS is an Arch Linux gaming distribution designed to install directly on your PC and boot into Lumen.** Pick up a controller, choose your profile, and browse PC games and console collections from the couch.
 
 **In development** · [Tour Lumen](#tour-lumen) · [Testing status](#testing-status) · [Share feedback](#share-feedback)
 
@@ -14,15 +14,15 @@
 
 ## Tour Lumen
 
-- **Lumen Home** puts recent games, the Store, Game Library, and Settings on one shelf. Each local profile keeps its own recent games and preferences.
-- **Game Library** brings together Steam installs, local PC games, and console titles. Search by name, choose a cover, or open a game's details to check its runtime and setup requirements.
-- **Emulator collections** group games by system. Press **Down** on Home to browse consoles, then choose a system to see its games and settings.
-- **Lumen Control Center** opens with **F1** in the shell. Check downloads, adjust sound, view notifications, or switch back to Home.
+- **Home** keeps your recent games, the Store, Game Library, and Settings together. Each player gets their own profile, preferences, and recent games.
+- **Game Library** brings together Steam installs, local PC games, and console titles. Search by name, pick cover art, and check what each game needs to run.
+- **Emulator collections** let you browse by console and adjust settings for each system.
+- **Control Center** puts sound, network settings, downloads, and notifications within reach.
 - **Controller profiles** save player assignments and calibration. Available controls vary by emulator.
 
 ### Windows interface preview
 
-These two views use PSOS Qt components and a snapshot of **63 local titles across 11 platforms**. Game sessions and system actions are simulated.
+The Windows preview shows Lumen with **63 games from a local collection across 11 platforms**. Game sessions and system actions are simulated.
 
 | Game Library | Emulator shelf |
 | --- | --- |
@@ -30,22 +30,20 @@ These two views use PSOS Qt components and a snapshot of **63 local titles acros
 
 ## Testing status
 
-**Can I install PSOS?** This repository is a preview of the project. The source tree and installer are not included here. These captures show two separate Linux development tests.
+**A public installer is not available yet.** We're testing bare-metal installation, graphics support, and controller navigation. The Linux screenshots below come from two separate virtual machine tests.
 
 | Installed system in QEMU | Lumen over OpenTTD |
 | --- | --- |
 | [![First boot into Lumen Home with an empty recent games shelf](first-boot-linux.png)](first-boot-linux.png) | [![The passive Lumen Control Center over an OpenTTD map in Gamescope](lumen-openttd-linux.png)](lumen-openttd-linux.png) |
-| A networked test installation booted from its virtual disk and reached Home using Weston. | A separate Linux test displayed Lumen over a running game under Gamescope. The menu opened and closed automatically. |
+| After installation, PSOS booted from the virtual disk into Lumen Home. | Lumen appeared over a running game in Gamescope. The menu opened and closed automatically. |
 
-**Next hardware test** — Open Lumen with the Guide button, navigate without sending input to the game, then close the menu and confirm the player regains control.
+One milestone we're working toward is opening Lumen with the Guide button, navigating the menu without affecting the game, and handing control back to the player when the menu closes.
 
-A game appearing in the library does not establish compatibility. Bring your own games and any required firmware, BIOS files, or keys. PSOS does not include commercial games or proprietary system files.
+A game appearing in the library doesn't guarantee compatibility. You'll need your own games and any required firmware, BIOS files, or keys.
 
 ## Share feedback
 
-Which game, controller, or handheld would you like to see tested? [Open a GitHub issue](https://github.com/Bryantad/PlaySpectrum-OS/issues/new) with the model or title and what you want to try.
-
-If you have a development build, include the build revision, hardware or VM, graphics driver, and steps to reproduce the issue. For a game report, include the runtime version and how far you got. Remove account details and personal file paths from screenshots and logs.
+**What would you play on PSOS?** [Suggest a game, controller, or PC to test](https://github.com/Bryantad/PlaySpectrum-OS/issues/new). Include the game title or hardware model and what you'd like to try.
 
 ## License
 
