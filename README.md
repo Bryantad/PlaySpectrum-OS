@@ -26,6 +26,10 @@ RetroNetwork+ is the social hub for retro gaming on PSOS. Use one ID to add frie
 
 We're working to bring online multiplayer back to classic games, one title at a time.
 
+![RetroNetwork+ Home in Lumen with Arcade, friends, and party controls](retronetwork-plus.png)
+
+*RetroNetwork+ running offline in the Windows showcase.*
+
 ### Windows interface preview
 
 The Windows preview shows Lumen with **63 games from a local collection across 11 platforms**. Game sessions and system actions are simulated.
