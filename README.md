@@ -6,7 +6,7 @@
 
 **PlaySpectrum OS is an Arch Linux gaming distribution designed to install directly on your PC and boot into Lumen.** Pick up a controller, choose your profile, and browse PC games and console collections from the couch.
 
-**In development** · [Tour Lumen](#tour-lumen) · [Testing status](#testing-status) · [Share feedback](#share-feedback)
+**In development** · [Tour Lumen](#tour-lumen) · [Testing status](#testing-status) · [Roadmap](ROADMAP.md) · [FAQ](FAQ.md) · [Share feedback](#share-feedback)
 
 ![Lumen Home on Linux showing a PC campaign and three Game Boy Advance titles](lumen-home-linux.png)
 
@@ -24,7 +24,7 @@
 
 RetroNetwork+ is the social hub for retro gaming on PSOS. Use one ID to add friends, chat in a party, and take turns in the Live Arcade on your local network.
 
-We're working to bring online multiplayer back to classic games, one title at a time.
+We're working to bring online multiplayer back to classic games, one title at a time. [See how Live Arcade works](RETRO_NETWORK_PLUS.md).
 
 ![RetroNetwork+ Home in Lumen with Arcade, friends, and party controls](retronetwork-plus.png)
 
@@ -47,7 +47,7 @@ The Windows preview shows Lumen with **63 games from a local collection across 1
 
 ## Testing status
 
-**A public installer is not available yet.** We're testing bare-metal installation, graphics support, and controller navigation. The Linux screenshots below come from two separate virtual machine tests.
+**A public installer is not available yet.** We still need to verify installation, graphics, and controller navigation on a physical PC. The Linux screenshots below come from two separate virtual machine tests.
 
 | Installed system in QEMU | Lumen over OpenTTD |
 | --- | --- |
@@ -58,10 +58,16 @@ One milestone we're working toward is opening Lumen with the Guide button, navig
 
 A game appearing in the library doesn't guarantee compatibility. You'll need your own games and any required firmware, BIOS files, or keys.
 
+[Hardware tests](HARDWARE.md) · [Game and emulator compatibility](COMPATIBILITY.md) · [Changelog](CHANGELOG.md)
+
 ## Share feedback
 
-**What would you play on PSOS?** [Suggest a game, controller, or PC to test](https://github.com/Bryantad/PlaySpectrum-OS/issues/new). Include the game title or hardware model and what you'd like to try.
+**What would you play on PSOS?** [Suggest a game, controller, or PC to test](https://github.com/Bryantad/PlaySpectrum-OS/issues/new?template=test-request.yml). You can also [report a bug or request a feature](https://github.com/Bryantad/PlaySpectrum-OS/issues/new/choose).
+
+For security concerns, [report privately](SECURITY.md).
 
 ## License
 
-PSOS code is licensed under the MIT License. Third-party software, game names, and artwork belong to their respective owners.
+Lumen and RetroNetwork+ are proprietary. Their source code is private. This repository shares documentation and screenshots.
+
+[Rights notice](LICENSE.md) · [Branding and media](BRANDING.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)

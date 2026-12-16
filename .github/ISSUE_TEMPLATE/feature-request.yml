@@ -1,0 +1,28 @@
+name: Request a feature
+description: Suggest an improvement to PSOS, Lumen, or RetroNetwork+.
+title: '[Idea] '
+body:
+- type: markdown
+  attributes:
+    value: This issue will be public. Leave out credentials, personal details, source files, game files, and raw logs. [Report security issues privately](https://github.com/Bryantad/PlaySpectrum-OS/security/advisories/new).
+- type: input
+  id: area
+  attributes:
+    label: Which part of PSOS?
+    description: For example, Game Library or Control Center.
+  validations:
+    required: true
+- type: textarea
+  id: problem
+  attributes:
+    label: What are you trying to do?
+    description: Describe the problem or missing option.
+  validations:
+    required: true
+- type: textarea
+  id: outcome
+  attributes:
+    label: How would you like it to work?
+    description: Tell us what a successful result would look like.
+  validations:
+    required: true

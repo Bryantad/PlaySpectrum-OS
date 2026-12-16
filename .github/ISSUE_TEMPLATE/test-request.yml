@@ -1,0 +1,42 @@
+name: Suggest a game or device
+description: Tell us what you want to play or which setup to test.
+title: '[Test] '
+body:
+- type: markdown
+  attributes:
+    value: This issue will be public. Leave out credentials, personal details, source files, game files, and raw logs. [Report security issues privately](https://github.com/Bryantad/PlaySpectrum-OS/security/advisories/new).
+- type: dropdown
+  id: category
+  attributes:
+    label: What should we test?
+    description: Choose the closest match.
+    options:
+    - Game
+    - Emulator
+    - Controller
+    - PC or handheld
+    - Live Arcade
+    - Other
+  validations:
+    required: true
+- type: input
+  id: subject
+  attributes:
+    label: Title or model
+    description: Include the platform, edition, or device model if you know it.
+  validations:
+    required: true
+- type: textarea
+  id: goal
+  attributes:
+    label: What should work?
+    description: Describe the mode, controller action, or setup you want to use.
+  validations:
+    required: true
+- type: input
+  id: setup
+  attributes:
+    label: Hardware details
+    description: CPU, GPU, or connection type. Leave out serial numbers.
+  validations:
+    required: false

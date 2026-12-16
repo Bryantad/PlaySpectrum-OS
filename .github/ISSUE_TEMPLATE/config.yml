@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+- name: Report a security issue privately
+  url: https://github.com/Bryantad/PlaySpectrum-OS/security/advisories/new
+  about: Send security concerns to the maintainers without opening a public issue.

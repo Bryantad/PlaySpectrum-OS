@@ -1,0 +1,28 @@
+name: Request media permission
+description: Ask about using a PSOS logo or screenshot.
+title: '[Media] '
+body:
+- type: markdown
+  attributes:
+    value: This issue will be public. Leave out credentials, personal details, source files, game files, and raw logs. [Report security issues privately](https://github.com/Bryantad/PlaySpectrum-OS/security/advisories/new).
+- type: input
+  id: asset
+  attributes:
+    label: Image or logo
+    description: Include the file name or a link to the project page.
+  validations:
+    required: true
+- type: input
+  id: publication
+  attributes:
+    label: Publication or channel
+    description: Use a public name. Omit private contact information.
+  validations:
+    required: true
+- type: textarea
+  id: usage
+  attributes:
+    label: Planned use
+    description: Describe the audience, format, and any edits. Please wait for permission before reuse unless you already have the right to use it.
+  validations:
+    required: true

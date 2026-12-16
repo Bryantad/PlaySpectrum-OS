@@ -1,0 +1,48 @@
+name: Report a bug
+description: Describe an issue you can reproduce or a problem in the documentation.
+title: '[Bug] '
+body:
+- type: markdown
+  attributes:
+    value: This issue will be public. Leave out credentials, personal details, source files, game files, and raw logs. [Report security issues privately](https://github.com/Bryantad/PlaySpectrum-OS/security/advisories/new).
+- type: dropdown
+  id: area
+  attributes:
+    label: Where did you see the problem?
+    description: Choose the screen or environment.
+    options:
+    - Documentation or gallery
+    - Linux test build
+    - Windows showcase
+    - RetroNetwork+
+    - Other
+  validations:
+    required: true
+- type: input
+  id: version
+  attributes:
+    label: Build or page
+    description: Enter a version, date, or page name.
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: Steps to reproduce
+    description: List what you selected in order.
+  validations:
+    required: true
+- type: textarea
+  id: expected
+  attributes:
+    label: Expected result
+    description: What did you expect to happen?
+  validations:
+    required: true
+- type: textarea
+  id: actual
+  attributes:
+    label: Actual result
+    description: What happened instead? Remove personal details from any screenshot.
+  validations:
+    required: true
