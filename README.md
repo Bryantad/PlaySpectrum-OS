@@ -28,7 +28,14 @@ We're working to bring online multiplayer back to classic games, one title at a 
 
 ![RetroNetwork+ Home in Lumen with Arcade, friends, and party controls](retronetwork-plus.png)
 
-*RetroNetwork+ running offline in the Windows showcase.*
+*RetroNetwork+ Home in the offline Windows showcase.*
+
+#### Live Arcade
+
+| Arcade lobby | Live cabinet |
+| --- | --- |
+| [![Night Shift Arcade and Skyline Social in the room browser](arcade-lobby.png)](arcade-lobby.png) | [![Signal Catch with Player 2 at the controls, Player 1 in line, and chat open](live-arcade.png)](live-arcade.png) |
+| Browse rooms in the Windows showcase. Players here are simulated. | Player 2 takes a turn in Signal Catch while Player 1 waits. We ran both clients on one Windows PC. |
 
 ### Windows interface preview
 
