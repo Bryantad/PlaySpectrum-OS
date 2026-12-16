@@ -20,6 +20,12 @@
 - **Control Center** puts sound, network settings, downloads, and notifications within reach.
 - **Controller profiles** save player assignments and calibration. Available controls vary by emulator.
 
+### RetroNetwork+
+
+RetroNetwork+ is the social hub for retro gaming on PSOS. Use one ID to add friends, chat in a party, and take turns in the Live Arcade on your local network.
+
+We're working to bring online multiplayer back to classic games, one title at a time.
+
 ### Windows interface preview
 
 The Windows preview shows Lumen with **63 games from a local collection across 11 platforms**. Game sessions and system actions are simulated.
