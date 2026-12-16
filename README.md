@@ -37,9 +37,10 @@ We're working to bring online multiplayer back to classic games, one title at a 
 | [![Night Shift Arcade and Skyline Social in the room browser](arcade-lobby.png)](arcade-lobby.png) | [![Signal Catch with Player 2 at the controls, Player 1 in line, and chat open](live-arcade.png)](live-arcade.png) |
 | Browse rooms in the Windows showcase. Players here are simulated. | Player 2 takes a turn in Signal Catch while Player 1 waits. We ran both clients on one Windows PC. |
 
-### Windows interface preview
+### l
+PlaySpectrum interface preview
 
-The Windows preview shows Lumen with **63 games from a local collection across 11 platforms**. Game sessions and system actions are simulated.
+The psos preview shows Lumen with **63 games from a local collection across 11 platforms**. Game sessions and system actions are simulated.
 
 | Game Library | Emulator shelf |
 | --- | --- |
@@ -47,9 +48,9 @@ The Windows preview shows Lumen with **63 games from a local collection across 1
 
 ## Testing status
 
-**A public installer is not available yet.** We still need to verify installation, graphics, and controller navigation on a physical PC. The Linux screenshots below come from two separate virtual machine tests.
+**A public installer is not available yet.** We still need to verify installation, graphics, and controller navigation on a physical PC. The Linux screenshots below come from two separate virtual machine tests with some bare metal.
 
-| Installed system in QEMU | Lumen over OpenTTD |
+| Installed system in 3900x RTX 5060ti | QEMU | Lumen over OpenTTD |
 | --- | --- |
 | [![First boot into Lumen Home with an empty recent games shelf](first-boot-linux.png)](first-boot-linux.png) | [![The passive Lumen Control Center over an OpenTTD map in Gamescope](lumen-openttd-linux.png)](lumen-openttd-linux.png) |
 | After installation, PSOS booted from the virtual disk into Lumen Home. | Lumen appeared over a running game in Gamescope. The menu opened and closed automatically. |
